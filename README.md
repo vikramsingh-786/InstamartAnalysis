@@ -48,6 +48,39 @@ The time analysis is conducted in `analysis_on_time.py`.
 
 To run this project, you will need to have Python 2 installed, along with the necessary libraries.
 
+2. Data Setup:
+Download the required dataset (e.g., from the Instacart Kaggle competition).
+Place all .csv files into a data subfolder within your project directory.
+Important: The scripts contain a hardcoded path (/Users/soojunghong/Documents/safariML/ML_python/kaggle/InstacartAnalysis/data/). You must update this path variable in all relevant Python files to point to your local data folder.
+3. Install Dependencies:
+It is recommended to use a virtual environment. You can install all the required packages using pip:
+code
+Bash
+pip install pandas numpy scipy scikit-learn nltk gensim textblob matplotlib
+4. Download NLTK Data:
+After installing nltk, you need to download the required data packages. Run the following in a Python interpreter:
+code
+Python
+import nltk
+nltk.download('stopwords')
+nltk.download('wordnet')
+Usage
+To generate the user profiles, execute the user_profile.py script from your terminal.
+code
+Bash
+python user_profile.py
+The script will process the data for a specified range of users (e.g., users 1 to 200 in the provided code) and generate a DataFrame containing the user ID, their profile name (based on product topics), and their typical shopping day and hour.
+Dependencies
+This project relies on the following Python libraries:
+pandas
+numpy
+scipy
+scikit-learn
+nltk
+gensim
+textblob
+
+
 **1. Clone the repository:**
 ```bash
 git clone <your-repository-url>
